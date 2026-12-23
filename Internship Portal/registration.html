@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <style></style>
+</head>
+<body>
+<header>
+    <h1>Student Registration Form</h1>
+    <nav><a href="index.html">Home</a> | <a href="student-dashboard.html">Dashboard</a></nav>
+</header>
+
+<main>
+<form action="#" method="post" enctype="multipart/form-data" target="_self" autocomplete="on">
+
+<fieldset>
+<legend>Personal Information</legend>
+
+<label>Full Name:</label>
+<input type="text" name="fullname" placeholder="Enter your name" required minlength="3" maxlength="50" autofocus><br><br>
+
+<label>Password:</label>
+<input type="password" name="password" required><br><br>
+
+<label>Email:</label>
+<input type="email" name="email" placeholder="example@gmail.com" required><br><br>
+
+<label>Age:</label>
+<input type="number" name="age" min="18" max="35" step="1"><br><br>
+
+<label>Mobile:</label>
+<input type="tel" name="mobile" pattern="[0-9]{10}" placeholder="10 digit number"><br><br>
+
+<label>Portfolio URL:</label>
+<input type="url" name="portfolio"><br><br>
+
+<label>Search:</label>
+<input type="search" name="search" placeholder="Search domain"><br><br>
+
+<label>Date of Birth:</label>
+<input type="date" name="dob"><br><br>
+
+<label>Preferred Time:</label>
+<input type="time" name="time"><br><br>
+
+<label>Interview Date and Time:</label>
+<input type="datetime-local" name="interview"><br><br>
+
+<label>Joining Month:</label>
+<input type="month" name="joining"><br><br>
+
+<label>Preferred Week:</label>
+<input type="week" name="week"><br><br>
+</fieldset>
+
+<fieldset>
+<legend>Academic Information</legend>
+
+<label>Gender:</label>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other
+<br><br>
+
+<label>Skills:</label>
+<input type="checkbox" name="skills" value="html"> HTML
+<input type="checkbox" name="skills" value="python"> Python
+<input type="checkbox" name="skills" value="java"> Java
+<br><br>
+
+<label>College:</label>
+<input type="text" name="college" list="colleges">
+<datalist id="colleges">
+    <option value="ADYPSOE">
+    <option value="SPPU">
+    <option value="Other">
+</datalist>
+<br><br>
+
+<label>Qualification:</label>
+<select name="qualification">
+    <optgroup label="Graduation">
+        <option>B.E.</option>
+        <option>B.Tech</option>
+        <option>BCA</option>
+    </optgroup>
+    <optgroup label="Post Graduation">
+        <option>MCA</option>
+        <option>M.Tech</option>
+    </optgroup>
+</select>
+<br><br>
+</fieldset>
+
+<fieldset>
+<legend>Internship Details</legend>
+
+<label>Internship Domain:</label>
+<select name="domain" multiple size="4">
+    <option>Full Stack Development</option>
+    <option>Python Development</option>
+    <option>Web Development</option>
+    <option>Data Analytics</option>
+</select>
+<br><br>
+
+<label>Upload Resume:</label>
+<input type="file" name="resume" accept=".pdf,.doc,.docx"><br><br>
+
+<label>Skill Level:</label>
+<input type="range" name="level" min="1" max="10" value="5"><br><br>
+
+<label>Favorite Color:</label>
+<input type="color" name="color"><br><br>
+
+<label>Additional Information:</label>
+<textarea name="message" rows="4" cols="40" placeholder="Write about yourself"></textarea>
+<br><br>
+
+<label>Expected Completion:</label>
+<progress value="60" max="100">60%</progress><br><br>
+
+<label>Skill Rating:</label>
+<meter min="0" max="100" value="75">75%</meter><br><br>
+
+<label>Application Status:</label>
+<output>Pending</output><br><br>
+
+<input type="hidden" name="formid" value="STU2026">
+<input type="submit" value="Submit Registration">
+<input type="reset" value="Reset Form">
+<input type="button" value="Normal Button">
+<input type="image" src="images/submit.png" alt="Submit" width="80" height="30">
+</fieldset>
+
+</form>
+</main>
+<footer><p>DevTech IT Solution</p></footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Internship Gallery</title>
+<style></style>
+</head>
+<body>
+<header>
+<h1>Internship Multimedia Gallery</h1>
+<nav><a href="index.html">Home</a> | <a href="about.html">About</a></nav>
+</header>
+
+<main>
+<section>
+<h2>Training Images</h2>
+<figure>
+<picture>
+<source srcset="images/training.webp" type="image/webp">
+<img src="images/training.jpg" alt="Students in training" width="300" height="200">
+</picture>
+<figcaption>Students participating in training.</figcaption>
+</figure>
+</section>
+
+<section>
+<h2>Training Audio</h2>
+<audio controls>
+<source src="media/training.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+</section>
+
+<section>
+<h2>Training Video</h2>
+<video width="400" height="250" controls>
+<source src="media/training.mp4" type="video/mp4">
+<track src="media/subtitles.vtt" kind="subtitles" srclang="en" label="English">
+Your browser does not support video.
+</video>
+</section>
+
+<section>
+<h2>Embedded Content</h2>
+<iframe src="about.html" width="400" height="200" title="About DevTech"></iframe>
+<br>
+<embed src="documents/sample.pdf" type="application/pdf" width="400" height="300">
+<br>
+<object data="documents/sample.pdf" type="application/pdf" width="400" height="300">
+PDF document
+</object>
+</section>
+
+<section>
+<h2>Image Map</h2>
+<img src="images/training.jpg" alt="Training map" usemap="#trainingmap" width="300" height="200">
+<map name="trainingmap">
+<area shape="rect" coords="0,0,150,200" href="about.html" alt="About">
+<area shape="rect" coords="151,0,300,200" href="internship.html" alt="Internships">
+</map>
+</section>
+
+<section>
+<h2>SVG Example</h2>
+<svg width="200" height="100" xmlns="http://www.w3.org/2000/svg">
+<circle cx="50" cy="50" r="35" fill="green"/>
+<text x="100" y="55">HTML5</text>
+</svg>
+</section>
+
+<section>
+<h2>Math Example</h2>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+<mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mi>c</mi>
+</math>
+</section>
+</main>
+<footer><p>DevTech Gallery</p></footer>
+</body>
+</html>
